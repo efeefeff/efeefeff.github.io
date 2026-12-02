@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="LAST SURVIVAL — draft privacy policy">
+  <title>Privacy Policy — Draft | LAST SURVIVAL</title>
+  <style>
+    :root{color-scheme:light;font:17px/1.65 system-ui,sans-serif;color:#202a35;background:#f5f7fa}*{box-sizing:border-box}body{margin:0}header,main,footer{max-width:960px;margin:auto;padding:24px}main{background:white;border:1px solid #dde3eb;border-radius:12px}nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px}a{color:#1459a6;text-underline-offset:3px}a:focus-visible{outline:3px solid #1459a6;outline-offset:4px}h1{font-size:2rem;line-height:1.2}h2{font-size:1.35rem;margin-top:2rem}h3{font-size:1.1rem}.draft{padding:18px;border-left:5px solid #a15b00;background:#fff5e3}.lead{font-size:1.1rem}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.94rem}th,td{text-align:left;vertical-align:top;border-bottom:1px solid #dce1e8;padding:12px}th{background:#eef2f7}footer{font-size:.9rem}.skip{display:inline-block;margin:12px 24px}code{overflow-wrap:anywhere}section{scroll-margin-top:20px}@media(max-width:600px){header,main,footer{padding:18px}main{border-radius:0}h1{font-size:1.7rem}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><strong>LAST SURVIVAL</strong><nav aria-label="Document links"><a href="privacy.html" aria-current="page">Privacy</a><a href="delete-account.html">Request account deletion</a><a href="gizlilik.html" lang="tr" hreflang="tr">Türkçe</a></nav></header>
+<main id="main">
+  <h1>Privacy Policy</h1>
+  <p>Source review date: <time datetime="2026-11-25">25 November 2026</time>.</p>
+  <aside class="draft" aria-label="Draft status"><strong>DRAFT — not a published policy.</strong> This document is not legal advice. Contact, controller identity, legal and transfer grounds, audience, provider retention and support timeframes must be completed in the fields marked <strong>OWNER DECISION (KULLANICI KARARI)</strong>. Release and live SDK/service settings must be verified before using this as a firm commitment.</aside>
+  <p class="lead">This notice covers the game's account, community, purchase, advertising, analytics and cloud-save services. The device's local game save, the developer's server account and Google Play Games cloud saves are separate scopes.</p>
+
+  <section><h2>1. Controller and contact</h2>
+    <p>Game/developer brand: <strong>LAST SURVIVAL / Efe Games</strong>. Controller identity and required address for publication: <strong>[awaiting confirmation]</strong> — OWNER DECISION. Verify that this matches the store listing.</p>
+    <p>Send privacy, access, correction and deletion requests by email to <a href="mailto:efegames.destek@gmail.com">efegames.destek@gmail.com</a>.</p>
+  </section>
+
+  <section><h2>2. Data and purposes</h2>
+    <ul>
+      <li><strong>Account and profile:</strong> Google Play Games (PGS) player identity, display name, Firebase user ID (UID), session and account linkage for sign-in, account management and online services.</li>
+      <li><strong>Chat and clans:</strong> message text, author/display name, time, room, clan name, membership and role for communication and community features. Messages and names are visible to relevant room players; relevant players see clan information.</li>
+      <li><strong>Security and moderation:</strong> reporter/subject identities, message references, reports/decisions, mutes and rate-limit records to prevent abuse and fraud. Whether blocking data is on the device or server depends on the released version.</li>
+      <li><strong>Purchases:</strong> product, order/transaction information, purchase token, obfuscated account linkage and delivery/revocation records through Unity IAP / Google Play Billing for verification, fulfillment, preventing duplicate delivery and disputes. The reviewed game purchase flow has no card-number field; Google Play processes payment.</li>
+      <li><strong>Game analytics:</strong> consented Firebase Analytics game events, sessions/progress, interactions, pseudonymous profile identity, SDK app/installation IDs and technical information for game and service analysis. Pseudonymous identifiers do not make data fully anonymous.</li>
+      <li><strong>Crashes and performance:</strong> Firebase Crashlytics crash stacks and device/OS details; SDK diagnostics and IAP/PGS technical/stability data for debugging and operating services. Firebase consent alone does not control every SDK.</li>
+      <li><strong>Support:</strong> the reply address, request details and minimum necessary ownership-verification information you send, to answer and handle rights requests. Do not send sensitive personal data, passwords, session tokens or verification codes.</li>
+    </ul>
+    <p>SDKs may process network IP addresses without a location permission; inferred general country/region may be approximate location. Camera/microphone recording, contacts, health data or precise GPS collection was not found in the reviewed flows; this does not replace final SDK/permission verification. Do not post sensitive information or another person's personal data in chat.</p>
+  </section>
+
+  <section><h2>3. Services and SDKs in scope</h2>
+    <p><strong>Firebase Authentication</strong> handles PGS sign-in and UID/sessions; <strong>Realtime Database</strong> holds social data; <strong>Cloud Functions</strong> handles chat/clans, validation, purchases and account deletion. <strong>App Check / Play Integrity</strong> uses attestation and security signals. <strong>Firebase Installations and Remote Config REST</strong> process installation identity and app technical information for social configuration. These service functions are separate from ad consent.</p>
+    <p><strong>Google Play Games</strong> handles player identity and, where enabled, achievements/scores and Saved Games progress/save metadata. Local game saves are on the device; cloud synchronization sends save data to Google.</p>
+    <p><strong>AdMob rewarded ads / UMP:</strong> the SDK collects and shares IP addresses, ad/device identifiers, interactions and diagnostics for advertising, analytics and fraud prevention. UMP manages advertising privacy choices. <a href="https://developers.google.com/admob/unity/privacy/play-data-disclosure">AdMob disclosure</a> and <a href="https://developers.google.com/admob/unity/privacy">UMP guide</a>.</p>
+    <p><strong>Unity IAP 5.4.4 / Play Billing:</strong> the purchasing service has its own transaction, identifier and technical data. Disabling Firebase analytics does not automatically stop the service's required data. <a href="https://docs.unity.com/en-us/iap/privacy-and-consent/overview">Unity IAP privacy information</a>. This draft does not assume that separate Firebase Performance Monitoring or UGS Analytics services are active.</p>
+  </section>
+
+  <section><h2>4. Choices and withdrawing consent</h2>
+    <p>The launch choice for Firebase Analytics and Crashlytics is off by default; you can decline and play the core game. Change it through Settings → Privacy choices. Deleting previously transmitted data requires a separate request.</p>
+    <p>Ad consent uses the separate UMP flow, showing a required form when applicable. Use AdMob privacy options in Settings when required to make a new choice. Personalization depends on region, consent and advertising configuration; non-personalized ads may still process data. Android ad privacy controls offer advertising-ID deletion/reset; this does not automatically erase historical server data.</p>
+    <p>The core game is independent of the server account. With suitable configuration and an existing PGS session, silent sign-in may be attempted at launch; account/SDK collection therefore cannot all be described as starting only after tapping an online-feature button. Sending messages, clans and purchases are choices; using a service requires its necessary data.</p>
+    <p><strong>OWNER DECISION — release selection:</strong> some reviewed trees still require Analytics permission to initialize purchasing; the separate IAP tree removes that dependency. This draft makes no promise that purchase/restore works after declining Analytics until the final release is selected.</p>
+  </section>
+
+  <section id="retention"><h2>5. Retention and starting points</h2>
+    <div class="table-wrap"><table><caption>Retention configured in developer-server source</caption><thead><tr><th scope="col">Record</th><th scope="col">Period and scope</th></tr></thead><tbody>
+      <tr><td>Account, social profile, membership/role</td><td>Until account deletion, which removes linked server data. All roots in the final schema must be checked.</td></tr>
+      <tr><td>Visible chat</td><td>24-hour target. Physical cleanup runs hourly in bounded batches; workload or outages may delay removal.</td></tr>
+      <tr><td>Report / private report evidence</td><td><strong>30 days</strong> from the report record's timestamp; private evidence uses the expiry set at the first report. Private evidence does not copy message text. Account deletion removes related identity/report records earlier.</td></tr>
+      <tr><td>Separate moderation decision</td><td><strong>90 days</strong> from its record timestamp. This is not one universal period for all provider logs.</td></tr>
+      <tr><td>Unlinked token marker</td><td><strong>180 days</strong> from the server-recorded deletion-request time, to prevent reuse/fraud; UID linkage is removed. A one-way transaction identifier is not considered fully anonymous.</td></tr>
+      <tr><td>Purchase ledger summary</td><td><strong>3,660 days</strong> from the server-recorded deletion-request time for accounting/disputes: product, package, status, quantity and month, without UID, profile, order number or token. Unlinkability is not guaranteed.</td></tr>
+    </tbody></table></div>
+    <p>The 180-day and 3,660-day periods are code configuration, not a claim that a particular law requires them. <strong>OWNER DECISION:</strong> confirm the legal grounds, necessity and access restrictions. Any additional mandatory legal exception must identify the data, reason and period to the requester; there is no open-ended blanket exception.</p>
+    <p><strong>Provider data:</strong> Analytics/Crashlytics, AdMob/UMP, Unity IAP, PGS, Auth security logs, infrastructure logs and backups have separate schedules. <a href="https://firebase.google.com/support/privacy">Firebase's notice</a> describes Crashlytics removal from live/backup systems beginning after 90 days of retention; this is not completed erasure at account deletion or exactly on day 90. The live Analytics user/event retention setting was not verified here. OWNER DECISION: the complete live-setting/contract-based schedule <strong>[awaiting confirmation]</strong>. This draft does not promise deletion of all data within 30/90 days.</p>
+    <p><strong>Support correspondence:</strong> post-closure retention and removal of ownership evidence <strong>[awaiting confirmation]</strong> — OWNER DECISION. Excessive account evidence should not be retained.</p>
+  </section>
+
+  <section><h2>6. Recipients, security and international transfers</h2>
+    <p>Google/Firebase and Unity services perform relevant processing. AdMob and advertising partners may process ad data, and Google Play/PGS may process their service data under their own terms. Display names, messages and clan content reach relevant players. A service-provider/user-action exception in Play Data safety does not remove actual transfers from this notice.</p>
+    <p>Server source restricts RTDB and Functions targets to europe-west1; other provider/contract regions may differ. Processing may occur outside Türkiye. <strong>OWNER DECISION:</strong> data/purpose-specific legal grounds <strong>[awaiting confirmation]</strong>; transfer grounds and safeguards <strong>[awaiting confirmation]</strong>. Data-sale statements and regional ad-sharing rights require separate confirmation; this draft does not infer a legal “no sale” conclusion from source code.</p>
+    <p>Reviewed production targets use or require HTTPS/TLS. TLS is not a claim of end-to-end encryption. Verify transfer encryption across every final SDK and connection before publication.</p>
+  </section>
+
+  <section id="deletion"><h2>7. Account and data deletion</h2>
+    <p><strong>In the app:</strong> Settings → Account and privacy → DELETE MY ACCOUNT → confirm. A sign-in within the last five minutes may be required. Server work runs in slices and resumes through hourly maintenance; errors may need operator review. “Received/pending” does not mean completed.</p>
+    <p><strong>Outside the app:</strong> the <a href="delete-account.html">account deletion request page</a> explains emailing support. Reinstalling the game or signing into it is not a prerequisite to starting an external request; ownership is verified separately and proportionately.</p>
+    <p>Deletion covers the Firebase Auth account, linked social profile, membership/role/room, messages and related report/moderation/operation records, subject to checking the final server schema. Other clan members remain; leadership may transfer or an empty clan closes. The reduced ledger/token exceptions above remain. Deletion is irreversible, does not issue an automatic refund and may affect access to paid rights through this account.</p>
+    <p>The server operation does not automatically delete device saves, your Google account, PGS/Saved Games cloud data, Google Play purchase history or previously collected Analytics/Crashlytics/AdMob/IAP provider data. <a href="delete-account.html#player-steps">Player steps for device and PGS data</a> are separate. The developer remains responsible for sending relevant requests to its processors; support must track applicable provider operations and outcomes. Operational readiness has not yet been verified.</p>
+  </section>
+
+  <section><h2>8. Rights, children and response</h2>
+    <p>Applicable law may provide rights to information/access, correction, deletion, objection, restriction, withdrawal of consent and complaints to an authority. Send your request scope and reply address to <strong>efegames.destek@gmail.com</strong>. Source does not establish a support deadline: <strong>[awaiting confirmation]</strong> — OWNER DECISION; complete it with applicable legal timeframes and delay notices. Operational scope for deleting specific data without closing the account also needs confirmation.</p>
+    <p><strong>Audience/regions and children's-data approach: Ages 16 and up. The distribution plan excludes Belgium and the Netherlands. — OWNER DECISION.</strong> The earlier 13+ suggestion is not final approval. Regional age/parental-consent rules, advertising and store audience settings must be determined together. Contact support about concerns involving a child's data.</p>
+  </section>
+  
+</main>
+<footer>LAST SURVIVAL / Efe Games · Contact: efegames.destek@gmail.com · Draft updated 2 December 2026.</footer>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="LAST SURVIVAL — uygulama dışından hesap ve veri silme talebi taslağı">
+  <title>Hesap ve Veri Silme Talebi — Taslak | LAST SURVIVAL</title>
+  <style>
+    :root{color-scheme:light;font:17px/1.65 system-ui,sans-serif;color:#202a35;background:#f5f7fa}*{box-sizing:border-box}body{margin:0}header,main,footer{max-width:920px;margin:auto;padding:24px}main{background:white;border:1px solid #dde3eb;border-radius:12px}nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px}a{color:#1459a6;text-underline-offset:3px}a:focus-visible{outline:3px solid #1459a6;outline-offset:4px}h1{font-size:2rem;line-height:1.2}h2{font-size:1.35rem;margin-top:2rem}.draft{padding:18px;border-left:5px solid #a15b00;background:#fff5e3}.request{padding:22px;background:#edf4fc;border:1px solid #aec8e6;border-radius:8px}.lead{font-size:1.1rem}footer{font-size:.9rem}.skip{display:inline-block;margin:12px 24px}section{scroll-margin-top:20px}@media(max-width:600px){header,main,footer{padding:18px}main{border-radius:0}h1{font-size:1.7rem}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#talep">Silme talebi yoluna geç</a>
+<header><strong>LAST SURVIVAL / Efe Games</strong><nav aria-label="Belge bağlantıları"><a href="gizlilik.html">Gizlilik politikası</a><a href="hesap-silme.html" aria-current="page">Hesap silme</a><a href="delete-account.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+  <h1>Hesap ve Veri Silme Talebi</h1>
+  <p>Kaynak inceleme tarihi: <time datetime="2026-11-25">25 Kasım 2026</time>.</p>
+  <aside class="draft"><strong>TASLAK — çalışan talep kanalı henüz doğrulanmadı.</strong> Bu belge hukuki görüş değildir. <strong>KULLANICI KARARI:</strong> efegames.destek@gmail.com, sorumlu ve süre alanları tamamlanmalı; gerçek HTTPS sayfası ve destek işletimi doğrulanmalıdır. Bu yerel dosya henüz Play Console'a girilecek canlı bir silme URL'si değildir.</aside>
+  <p class="lead">LAST SURVIVAL hesabınızı ve ilişkili geliştirici verilerinizi silme talebini, oyunu kurmadan veya oyuna giriş yapmadan başlatabilirsiniz. Satın alma yapmış olmanız gerekmez.</p>
+
+  <section class="request" id="talep"><h2>1. Uygulama dışından talep gönderin</h2>
+    <ol>
+      <li><strong>E-posta:</strong> <a href="mailto:efegames.destek@gmail.com?subject=LAST%20SURVIVAL%20-%20Hesap%20ve%20veri%20silme">efegames.destek@gmail.com</a> adresine yazın. Konu: <strong>LAST SURVIVAL — Hesap ve veri silme</strong>.</li>
+      <li>“LAST SURVIVAL hesabımın ve ilişkili verilerimin silinmesini istiyorum” ifadesini ve size yanıt verilebilecek adresi belirtin. Biliyorsanız oyuncu kimliği/görünen adı ekleyin; bilmiyorsanız bunu söyleyin. Kimliği bulmak için oyunu yeniden yüklemeniz gerekmez.</li>
+      <li>Destek, güvenli ve ölçülü hesap sahipliği doğrulamasını ve silme onayını e-posta üzerinden yürütür. Yalnız görünen ad, UID veya bir e-postayı kontrol ediyor olmak, bağlı oyun hesabının sahibi olduğunuzu tek başına kanıtlamaz. Satın almamış oyunculara da alternatif doğrulama yolu sağlanmalıdır.</li>
+    </ol>
+    <p><strong>Parola, Google doğrulama kodu, oturum/satın alma tokenı veya kart bilgisi göndermeyin.</strong> Destek gerekiyorsa asgari ek kanıtı güvenli biçimde ister; ilgisiz alanları kapatabilirsiniz. Talep başlatmak için uygulamaya dönme zorunluluğu yoktur.</p>
+    <p><strong>KULLANICI KARARI:</strong> gerçek izlenen destek e-postası, yetkili operatör ve uygulama gerektirmeyen sahiplik doğrulama prosedürü etkinleşmeden bu taslak çalışan silme hizmeti sayılmaz. Sayfa kendi başına veritabanına erişmez ve bir silme işlemi başlatmış gibi onay göstermez.</p>
+  </section>
+
+  <section><h2>2. Geliştiricinin sunucusunda silinenler</h2>
+    <ul>
+      <li>Firebase Auth hesabı ve UID'ye bağlı sosyal profil/oyuncu adı; ilgili hesap erişim ve görünüm bağlantıları.</li>
+      <li>Klan üyeliğiniz/rolünüz, oda atamalarınız, mesajlarınız ve ilişkili özel yazar/rapor kayıtları; bağlı rapor/moderasyon ve işlem sınırlama kayıtları.</li>
+      <li>Canlı satın alma/teslim ve geçmiş kayıtlarının kişiye bağlı alanları; aşağıdaki azaltılmış defter ve token işaretçisi istisnaları uygulanır.</li>
+      <li>Lider iseniz liderlik kalan üyeye devredilebilir; boş klan kapanır. Size ait kurucu bağlantısı ve gerektiğinde klan adı kaldırılır/değiştirilir. Başka oyuncuların hesapları ve bağımsız içerikleri silinmez.</li>
+    </ul>
+    <p><strong>KULLANICI KARARI — son sunucu şeması:</strong> challenge/skor tabloları ve sunucu tarafı engelleme şeması gibi ek verilerin temizliği seçilen backend'e göre doğrulanmalıdır. Kaynak ağaçlarının kapsamları aynı değildir; bu taslak tüm sürümlerde bütün köklerin silindiği sözü vermez.</p>
+  </section>
+
+  <section id="saklananlar"><h2>3. Saklanan azaltılmış veriler ve gerekçeleri</h2>
+    <ul>
+      <li><strong>180 gün:</strong> hesap bağlantısı kaldırılmış, tek yönlü satın alma token işaretçisi; ürün/paket bilgisiyle birlikte tekrar kullanım ve dolandırıcılığı önlemek için. UID tutulmaz; işlem işaretçisi tamamen anonim kabul edilmez.</li>
+      <li><strong>3.660 gün:</strong> satın alma defterinin ürün/paket, durum, miktar ve ay özeti; muhasebe/uyuşmazlık takibi amacıyla. UID, profil kimliği, sipariş numarası ve token bu özetten çıkarılır. Tam ve geri döndürülemez anonimlik garanti edilmez.</li>
+    </ul>
+    <p>Her iki süre sunucuda kayıtlı silme isteği zamanından başlar; süresi dolan kayıtlar periyodik bakımda kaldırılır. Kesinti/iş yükü temizliği geciktirebilir.</p>
+    <p><strong>Hukuki saklama ayrımı:</strong> bunlar kodda tanımlı amaç ve sürelerdir; “kanun kesin olarak 180/3.660 gün saklamayı zorunlu tutuyor” denmez. <strong>KULLANICI KARARI:</strong> geçerli hukuki gerekçe ve orantılılık doğrulanmalı. Bağlayıcı bir hukuki yükümlülük ek veri tutmayı gerektiriyorsa veri, gerekçe ve süre size açıklanmalıdır; bu taslak belirsiz/sınırsız ek saklama yetkisi yaratmaz.</p>
+    <p>Normal saklamada rapor <strong>30 gün</strong>, ayrı moderasyon kaydı <strong>90 gün</strong> tutulur; bunlar hesap silme sonrası otomatik kalacak genel istisnalar değildir, ilgili hesap kayıtları silme kapsamında daha erken kaldırılır. Ayrıntılar <a href="gizlilik.html#saklama">gizlilik politikasında</a>.</p>
+  </section>
+
+  <section id="oyuncu-adimlari"><h2>4. Cihazdaki kayıt ve PGS bulut kaydı için sizin adımlarınız</h2>
+    <p>Sunucu hesabı silme, cihazdaki oyun kaydınızı, yerel tercih/engelleme verisini, Google hesabınızı, Google Play satın alma geçmişinizi veya PGS Saved Games arşivlerinizi otomatik silmez. Yerel ve bulut kayıtlarını tamamen kaldırmak istiyorsanız her kapsamı ayrı ele alın.</p>
+    <ol>
+      <li><strong>Yerel kayıt:</strong> bulut eşitlemeyi durdurun. Android Ayarlar → Uygulamalar → LAST SURVIVAL → Depolama → Verileri/Depolamayı temizle yolunu kullanın; menü adı cihaza göre değişir. Bu işlem cihazdaki tüm oyun profillerini ve ayarları kaybettirebilir. Yalnız önbelleği temizlemek kayıt silmekle aynı değildir.</li>
+      <li><strong>PGS oyun verisi/bulut kapsamı:</strong> doğru Google hesabıyla <a href="https://play.google.com/games/profile">Play Games profilini</a> açın. Google'ın menüsünde Verileriniz → Play Games hesabı ve verilerini sil → tek oyun verisini sil bölümünden LAST SURVIVAL kaydını seçin. Güncel seçenek ve alternatif yollar için <a href="https://support.google.com/googleplay/answer/9130646?hl=tr">Google'ın oyun verisi silme yönergesini</a> izleyin. Tüm Google hesabını veya bütün oyunlarınızı silmeniz istenmez.</li>
+      <li><strong>Sonucu kontrol edin:</strong> skor/başarım ve bulut ilerlemesi kaybolabilir. PGS işleminin bu oyunun Saved Games arşivlerini de kapsadığını doğrulayın; kayıt hâlâ görünüyorsa destekten arşiv kapsamının takibini isteyin. Yeniden giriş/senkronizasyon, cihazda bıraktığınız ilerlemeyi yeniden buluta gönderebilir; silme tamamlanana kadar eşitlemeyin.</li>
+    </ol>
+    <p>Google tarafında oyun verisini silmek geliştiricinin sunucu hesabını ayrıca silmez; yukarıdaki destek/uygulama içi talep bu kapsam içindir. Kaybolmasını istemediğiniz ilerlemenin sonucunu anlamadan bu adımları uygulamayın.</p>
+  </section>
+
+  <section><h2>5. Diğer sağlayıcı verileri</h2>
+    <p>Firebase Analytics/Crashlytics, AdMob/UMP ve Unity IAP verileri ile altyapı günlükleri/yedekleri, hesap silme Function'ının dışında ayrı süreçlerdir. Talebinizde bunların da değerlendirilmesini isteyebilirsiniz. Destek, geliştirici adına işleyen sağlayıcılara uygulanabilir silme talebini iletmeli ve sonucu izlemelidir; yalnız sizi cihaz ayarlarına yönlendirmek bu sorumluluğu tamamlamaz.</p>
+    <p>Bağımsız veri sorumlusu olarak işleyen hizmetlerin ayrı başvuru yolu/saklama istisnası olabilir. Uygulanabilir yol ve takvim: <strong>[doğrulama bekliyor]</strong> — KULLANICI KARARI. <a href="https://docs.unity.com/en-us/iap/privacy-and-consent/overview">Unity IAP sağlayıcı başvuru açıklaması</a>. Reklam kimliğini sıfırlamak veya analitik rızasını kapatmak eski sağlayıcı verilerinin silindiğini kanıtlamaz.</p>
+  </section>
+
+  <section><h2>6. Uygulama içi alternatif ve işlem sonucu</h2>
+    <p>Oyuna erişiminiz varsa Ayarlar → Hesap ve gizlilik → HESABIMI SİL yolunu açıp onaylayabilirsiniz. Sunucu son beş dakika içinde giriş ister; yeniden giriş gerekebilir. Bu alternatif, dışarıdan başvuru için ön koşul değildir.</p>
+    <p>Silme işi beklemede kalabilir; periyodik bakım işi sürdürür. Çökmüş/kilitli işler operatör incelemesi isteyebilir. Talebin alınması tamamlanma değildir. Destek sonucu, kalan istisnaları ve gecikmeyi bildirmelidir. <strong>[doğrulama bekliyor]</strong> — KULLANICI KARARI: doğrulanmış hedef ve uygulanabilir yasal süre tamamlanmalı. Bu taslak “anında” veya “30 günde kesin silinir” sözü vermez.</p>
+    <p>Silme geri alınamaz, satın alma iadesi başlatmaz ve bu hesap üzerinden ücretli haklara erişimi/geri yüklemeyi etkileyebilir. Varsa aboneliklerinizi Google Play'den ayrıca yönetin; bu, silme isteği başlatmanın şartı değildir.</p>
+    <p>Hesabı kapatmadan belirli veri silme talebini de aynı kanala yazabilirsiniz; uygulanabilir kapsam/sağlayıcı işlemleri destek tarafından belirlenmeli ve bildirilmelidir. Bu hizmetin işletime hazır olması KULLANICI KARARI'dır.</p>
+  </section>
+
+  <section><h2>7. Talep veriniz ve sorumlu</h2>
+    <p>Talep yazışması ve asgari sahiplik kanıtı, talebi doğrulama ve yanıtlama için kullanılır. Kapanış sonrası süre <strong>[doğrulama bekliyor]</strong> — KULLANICI KARARI. Veri sorumlusu: <strong>[doğrulama bekliyor]</strong>. İletişim: <strong>efegames.destek@gmail.com</strong>. Diğer haklar ve aktarım bilgileri <a href="gizlilik.html">gizlilik politikasında</a>.</p>
+  </section>
+  <details><summary>Yayıncı için kaynak notu</summary><p>L/backend/firebase/src/account-deletion.mjs:6, :125, :141, :149, :172, :181, :204, :222, :229; index.mjs:89. Dış talep için enqueueVerifiedDeletion yalnız güvenilir operatör kütüphane yoludur; kaynakta herkese açık web/e-posta endpoint'i değildir. L/Assets/_Game/Scripts/Bootstrap/GameBootstrapper.LocalSocial.cs:28 yerel ve PGS kaydını ayırır. B/backend/firebase/src/account-deletion.mjs:144, :196 ek şema kapsamına sahiptir. Tam eşleştirme DATA-SAFETY.md / FARK.md içindedir. Bu belge hukuki görüş değildir; yayın veya canlı silme testi yapılmadı.</p></details>
+</main>
+<footer>LAST SURVIVAL / Efe Games · İletişim: efegames.destek@gmail.com · Taslak güncellemesi 2 Aralık 2026.</footer>
+</body>
+</html>

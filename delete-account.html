@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="LAST SURVIVAL — draft external account and data deletion request page">
+  <title>Account and Data Deletion Request — Draft | LAST SURVIVAL</title>
+  <style>
+    :root{color-scheme:light;font:17px/1.65 system-ui,sans-serif;color:#202a35;background:#f5f7fa}*{box-sizing:border-box}body{margin:0}header,main,footer{max-width:920px;margin:auto;padding:24px}main{background:white;border:1px solid #dde3eb;border-radius:12px}nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px}a{color:#1459a6;text-underline-offset:3px}a:focus-visible{outline:3px solid #1459a6;outline-offset:4px}h1{font-size:2rem;line-height:1.2}h2{font-size:1.35rem;margin-top:2rem}.draft{padding:18px;border-left:5px solid #a15b00;background:#fff5e3}.request{padding:22px;background:#edf4fc;border:1px solid #aec8e6;border-radius:8px}.lead{font-size:1.1rem}footer{font-size:.9rem}.skip{display:inline-block;margin:12px 24px}section{scroll-margin-top:20px}@media(max-width:600px){header,main,footer{padding:18px}main{border-radius:0}h1{font-size:1.7rem}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#request">Skip to the deletion request route</a>
+<header><strong>LAST SURVIVAL / Efe Games</strong><nav aria-label="Document links"><a href="privacy.html">Privacy policy</a><a href="delete-account.html" aria-current="page">Account deletion</a><a href="hesap-silme.html" lang="tr" hreflang="tr">Türkçe</a></nav></header>
+<main id="main">
+  <h1>Account and Data Deletion Request</h1>
+  <p>Source review date: <time datetime="2026-11-25">25 November 2026</time>.</p>
+  <aside class="draft"><strong>DRAFT — a working request channel has not yet been verified.</strong> This document is not legal advice. <strong>OWNER DECISION (KULLANICI KARARI):</strong> complete efegames.destek@gmail.com, controller and timeframe fields; verify the real HTTPS page and support operation. This local file is not yet a live deletion URL for Play Console.</aside>
+  <p class="lead">You can start a request to delete your LAST SURVIVAL account and associated developer-held data without installing or signing into the game. A purchase is not required.</p>
+
+  <section class="request" id="request"><h2>1. Send a request outside the app</h2>
+    <ol>
+      <li><strong>Email:</strong> write to <a href="mailto:efegames.destek@gmail.com?subject=LAST%20SURVIVAL%20-%20Account%20and%20data%20deletion">efegames.destek@gmail.com</a>. Subject: <strong>LAST SURVIVAL — Account and data deletion</strong>.</li>
+      <li>State “I request deletion of my LAST SURVIVAL account and associated data” and provide a reply address. Include your player ID/display name if known; say so if you do not know it. You do not have to reinstall the game to find it.</li>
+      <li>Support verifies ownership securely and proportionately and confirms deletion by email. A display name, UID or control of an email address alone is not sufficient proof of ownership of the linked game account. Players who have never purchased must have an alternative verification route.</li>
+    </ol>
+    <p><strong>Do not send passwords, Google verification codes, session/purchase tokens or card details.</strong> Support will request minimum additional evidence securely if necessary; unrelated details may be redacted. Starting a request does not require returning to the app.</p>
+    <p><strong>OWNER DECISION:</strong> this draft does not count as an operational deletion service until a monitored email address, authorized operator and app-independent ownership-verification procedure are active. The page itself has no database access and does not display a false deletion confirmation.</p>
+  </section>
+
+  <section><h2>2. What is deleted from developer servers</h2>
+    <ul>
+      <li>The Firebase Auth account and UID-linked social profile/player name, with relevant account-access/view links.</li>
+      <li>Your clan membership/role, room assignments, messages and associated private author/report records, with related report/moderation and rate-limit records.</li>
+      <li>Personal fields in live purchase/fulfillment and history records, subject to the reduced ledger and token-marker exceptions below.</li>
+      <li>If you are a leader, leadership may transfer to a remaining member; an empty clan closes. Your founder linkage and, where necessary, clan name are removed/changed. Other players' accounts and independent content are not deleted.</li>
+    </ul>
+    <p><strong>OWNER DECISION — final server schema:</strong> cleanup of additional data, including challenge/score tables and server-side blocking schemas, must be verified against the chosen backend. The source trees differ; this draft does not promise complete cleanup of every root in every version.</p>
+  </section>
+
+  <section id="retained"><h2>3. Reduced data retained and reasons</h2>
+    <ul>
+      <li><strong>180 days:</strong> an unlinked one-way purchase token marker with product/package information to prevent reuse and fraud. UID linkage is removed; a transaction marker is not considered fully anonymous.</li>
+      <li><strong>3,660 days:</strong> a purchase ledger summary of product/package, status, quantity and month for accounting/disputes. UID, profile identity, order number and token are removed from this summary. Complete irreversible anonymity is not guaranteed.</li>
+    </ul>
+    <p>Both periods begin at the server-recorded deletion-request time; expired records are removed by periodic maintenance. Outages/workload may delay cleanup.</p>
+    <p><strong>Legal-retention distinction:</strong> these are purposes and periods configured in code, not a claim that a law specifically mandates 180/3,660 days. <strong>OWNER DECISION:</strong> verify the applicable legal grounds and proportionality. If a binding legal duty requires additional retention, explain the data, reason and period to the requester; this draft creates no vague or unlimited additional retention authority.</p>
+    <p>Normal retention is <strong>30 days</strong> for reports and <strong>90 days</strong> for separate moderation records. These are not general exceptions that automatically survive account deletion; related account records are removed earlier through deletion. See the <a href="privacy.html#retention">privacy policy</a>.</p>
+  </section>
+
+  <section id="player-steps"><h2>4. Your steps for device saves and PGS cloud saves</h2>
+    <p>Server-account deletion does not automatically erase the device's game saves, local preferences/blocking data, your Google account, Google Play purchase history or PGS Saved Games archives. To remove local and cloud progress completely, address each scope separately.</p>
+    <ol>
+      <li><strong>Local saves:</strong> stop cloud synchronization. In Android Settings → Apps → LAST SURVIVAL → Storage, use Clear data/Clear storage; labels vary by device. This may remove all game profiles and settings on that device. Clearing only the cache is not the same as deleting saves.</li>
+      <li><strong>PGS game/cloud data:</strong> open your <a href="https://play.google.com/games/profile">Play Games profile</a> with the correct Google account. In Google's menus, use Your Data → Delete Play Games Account &amp; Data → Delete individual game data, and select LAST SURVIVAL. Follow <a href="https://support.google.com/googleplay/answer/9130646?hl=en">Google's current deletion instructions</a> for available labels and alternative routes. You are not asked to delete your entire Google account or every game.</li>
+      <li><strong>Check the result:</strong> scores/achievements and cloud progress may be lost. Confirm that the PGS operation covers this game's Saved Games archives too; if a save remains visible, ask support to track the archive scope. Signing in/synchronizing again may re-upload progress left on a device; keep synchronization off until deletion is complete.</li>
+    </ol>
+    <p>Deleting game data at Google does not separately delete the developer's server account; use the support/in-app request for that scope. Understand the effect on progress you want to keep before applying these steps.</p>
+  </section>
+
+  <section><h2>5. Other provider data</h2>
+    <p>Firebase Analytics/Crashlytics, AdMob/UMP and Unity IAP data, infrastructure logs and backups have separate processes outside the account-deletion Function. You may ask for these to be considered in your request. Support must send applicable deletion instructions to processors acting for the developer and track outcomes; merely directing you to device settings does not fulfill that responsibility.</p>
+    <p>A service acting as an independent controller may have a separate request route/retention exception. Applicable route and schedule: <strong>[awaiting confirmation]</strong> — OWNER DECISION. <a href="https://docs.unity.com/en-us/iap/privacy-and-consent/overview">Unity IAP request information</a>. Resetting an advertising ID or disabling analytics consent does not prove erasure of historical provider data.</p>
+  </section>
+
+  <section><h2>6. In-app alternative and outcome</h2>
+    <p>If you can access the game, use Settings → Account and privacy → DELETE MY ACCOUNT and confirm. The server requires sign-in within the last five minutes, so signing in again may be needed. This alternative is not a prerequisite for an external request.</p>
+    <p>The job may remain pending while periodic maintenance continues it. Crashed/locked jobs may require operator review. Receiving a request is not completion. Support must communicate the outcome, remaining exceptions and delays. <strong>[awaiting confirmation]</strong> — OWNER DECISION: complete the verified target and applicable legal timeframes. This draft does not promise “instant” or guaranteed 30-day erasure.</p>
+    <p>Deletion is irreversible, does not initiate a purchase refund and may affect access/restoration of paid rights through this account. Manage any subscriptions separately in Google Play; this is not a condition for starting a deletion request.</p>
+    <p>You can also request deletion of specific data without closing the account through the same channel; support must determine and explain applicable scope/provider steps. Operational readiness for this service is an OWNER DECISION.</p>
+  </section>
+
+  <section><h2>7. Request data and controller</h2>
+    <p>Request correspondence and minimum ownership evidence are used to verify and answer your request. Post-closure retention: <strong>[awaiting confirmation]</strong> — OWNER DECISION. Controller: <strong>[awaiting confirmation]</strong>. Contact: <strong>efegames.destek@gmail.com</strong>. See the <a href="privacy.html">privacy policy</a> for other rights and transfer information.</p>
+  </section>
+  <details><summary>Publisher source note</summary><p>L/backend/firebase/src/account-deletion.mjs:6, :125, :141, :149, :172, :181, :204, :222, :229; index.mjs:89. External enqueueVerifiedDeletion is a trusted operator library path, not a public web/email endpoint. L/Assets/_Game/Scripts/Bootstrap/GameBootstrapper.LocalSocial.cs:28 separates local and PGS saves. B/backend/firebase/src/account-deletion.mjs:144, :196 has additional schema coverage. Full mapping is in DATA-SAFETY.md / FARK.md. This document is not legal advice; no publication or live deletion test was performed.</p></details>
+</main>
+<footer>LAST SURVIVAL / Efe Games · Contact: efegames.destek@gmail.com · Draft updated 2 December 2026.</footer>
+</body>
+</html>
