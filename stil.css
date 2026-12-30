@@ -72,3 +72,34 @@ footer{padding-block:26px;font-size:15px;color:var(--sol)}footer div{display:fle
 .karsi{grid-template-columns:minmax(0,1fr)}.karsi .fark{max-width:340px;width:100%;margin-inline:auto}.karsi table{font-size:16px}
 .serit{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-5vw;padding-inline:5vw;padding-bottom:8px}.serit figure{flex:0 0 64%;scroll-snap-align:center}.buyu>div{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ekran,.sahne img,.adim *{transition:none}}
+
+.eylem {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 4px 26px;
+}
+.eylem a[href="#v271"] {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 44px;
+  color: #ffe2ae;
+  font-weight: 600;
+  text-underline-offset: 5px;
+}
+.eylem a[href="#v271"]:hover {color: #fff}
+@media (min-width: 761px) {
+  .iz b {font-size: clamp(20px, 2.15vw, 30px)}
+}
+
+/* İki ekranın oranları farklı. İkisinin de tamamını aynı alanda göster. */
+.karsi .fark {aspect-ratio: 864 / 1264; background: #090c16}
+.karsi .fark img {height: 100%; object-fit: contain; background: #090c16}
+.sahne img {object-fit: contain}
+#v271 .ikili > div {border-top: 1px solid #515055; padding-top: 16px}
+#v271 h3 {color: #ffcf8b}
+@media (max-width: 480px) {
+  .eylem {flex-direction: column}
+}
