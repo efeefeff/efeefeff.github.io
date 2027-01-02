@@ -103,3 +103,4 @@ footer{padding-block:26px;font-size:15px;color:var(--sol)}footer div{display:fle
 @media (max-width: 480px) {
   .eylem {flex-direction: column}
 }
+.v28-savas{margin-top:44px}
